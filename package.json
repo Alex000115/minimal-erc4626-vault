@@ -1,0 +1,8 @@
+{
+  "name": "minimal-erc4626-vault",
+  "version": "1.0.0",
+  "description": "Standardized DeFi yield vault",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
